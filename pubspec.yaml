@@ -1,0 +1,70 @@
+name: mock_app
+description: Production-grade Flutter mock app — Clean Architecture, BLoC, mock-backed.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^9.1.1
+  bloc: ^9.0.0
+
+  # Dependency injection
+  get_it: ^8.0.3
+
+  # Functional error handling
+  dartz: ^0.10.1
+
+  # Value equality
+  equatable: ^2.0.7
+
+  # Sealed-union immutability for BLoC events/states
+  freezed_annotation: ^3.0.0
+
+  # Routing
+  go_router: ^14.8.1
+
+  # Networking (configured though mocked)
+  dio: ^5.7.0
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.5
+
+  # Localization
+  intl: ^0.20.2
+
+  # UI
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  phosphor_flutter: ^2.1.0
+
+  # Misc
+  package_info_plus: ^8.1.2
+  connectivity_plus: ^6.1.1
+
+  cupertino_icons: ^1.0.8
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+  build_runner: ^2.4.13
+  freezed: ^3.0.6
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

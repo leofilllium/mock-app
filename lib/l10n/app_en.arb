@@ -1,0 +1,74 @@
+{
+  "@@locale": "en",
+  "appName": "Mock",
+
+  "authSignInTitle": "Sign in",
+  "authSignUpTitle": "Create account",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Password",
+  "authNameLabel": "Full name",
+  "authSignInCta": "Sign in",
+  "authSignUpCta": "Create account",
+  "authSwitchToSignUp": "No account? Create one.",
+  "authSwitchToSignIn": "Already have an account? Sign in.",
+  "authContinueWithGoogle": "Continue with Google",
+  "authContinueWithApple": "Continue with Apple",
+  "authOrDivider": "or",
+  "authForgotPassword": "Forgot password?",
+  "authValidationEmailRequired": "Email is required.",
+  "authValidationEmailInvalid": "Enter a valid email address.",
+  "authValidationPasswordRequired": "Password is required.",
+  "authValidationPasswordTooShort": "Password must be at least 6 characters.",
+  "authValidationNameRequired": "Name is required.",
+  "authErrorInvalidCredentials": "The credentials you entered are incorrect.",
+  "authErrorNetwork": "Connection failed. Check your network and try again.",
+  "authErrorUnknown": "Something went wrong. Please try again.",
+  "authSessionExpired": "Your session expired. Please sign in again.",
+
+  "homeTabMain": "Main",
+  "homeTabSettings": "Settings",
+
+  "profileVerified": "Verified",
+  "profileUnverified": "Unverified",
+  "profileMemberSince": "Member since {date}",
+  "@profileMemberSince": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "profileBusinessesHeading": "Businesses",
+  "profileBusinessesEmptyTitle": "No businesses yet.",
+  "profileBusinessesEmptyAction": "Add your first one.",
+  "profileBusinessEmployees": "{count} employees",
+  "@profileBusinessEmployees": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "profileBusinessRevenuePerMonth": "{amount}/mo",
+  "@profileBusinessRevenuePerMonth": {
+    "placeholders": { "amount": { "type": "String" } }
+  },
+  "profileStatusActive": "Active",
+  "profileStatusSuspended": "Suspended",
+  "profileStatusPending": "Pending",
+  "profileLoadError": "Couldn't load your profile.",
+  "profileRetry": "Retry",
+
+  "settingsAppearanceHeading": "Appearance",
+  "settingsThemeLabel": "Theme",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguageHeading": "Language",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageRussian": "Русский",
+  "settingsLanguageUzbek": "O'zbek",
+  "settingsAccountHeading": "Account",
+  "settingsLogout": "Sign out",
+  "settingsLogoutConfirmTitle": "Sign out?",
+  "settingsLogoutConfirmBody": "You'll need to sign in again to access your account.",
+  "settingsLogoutConfirmCta": "Sign out",
+  "settingsCancel": "Cancel",
+  "settingsAboutHeading": "About",
+  "settingsAboutVersion": "Version {version}",
+  "@settingsAboutVersion": {
+    "placeholders": { "version": { "type": "String" } }
+  }
+}
